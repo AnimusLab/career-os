@@ -1,0 +1,84 @@
+# ==========================================================
+# CareerOS Configuration
+# ==========================================================
+
+profile:
+  name: "Tanishq Dasari"
+
+  email: ""
+
+  phone: ""
+
+  github: "https://github.com/Tanishq1030"
+
+  linkedin: "https://www.linkedin.com/in/tanishq-dasari10/"
+
+  portfolio: "https://tan.animuslab.dev/"
+
+# ==========================================================
+# Career Goals
+# ==========================================================
+
+career:
+  city: "Mumbai"
+
+  country: "India"
+
+  target_role: "Backend Software Engineer"
+
+  preferred_roles:
+    - "Backend Software Engineer"
+    - "AI Software Engineer"
+    - "Platform Engineer"
+    - "Research Engineer"
+
+  minimum_salary_lpa: 10
+
+  target_salary_lpa: 15
+
+  dream_salary_lpa: 20
+
+  willing_to_relocate: true
+
+  work_mode: "Hybrid"
+
+# ==========================================================
+# AnimusLab
+# ==========================================================
+
+animuslab:
+  enabled: true
+
+  name: "AnimusLab"
+
+  website: "https://animuslab.dev"
+
+  target_clients: 5
+
+  target_profit_crore: 2
+
+# ==========================================================
+# Theme
+# ==========================================================
+
+theme:
+  color: "blue"
+
+  emoji: true
+
+# ==========================================================
+# Dashboard
+# ==========================================================
+
+dashboard:
+  show_quotes: true
+
+  show_weather: false
+
+  show_git_status: true
+
+# ==========================================================
+# Debug
+# ==========================================================
+
+debug: false

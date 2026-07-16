@@ -1,0 +1,16 @@
+[project]
+name = "career-os"
+version = "0.1.0"
+description = "Deterministic Career Operating System"
+requires-python = ">=3.13"
+
+dependencies = [
+    "typer",
+    "rich",
+    "questionary",
+    "pydantic",
+    "PyYAML",
+]
+
+[project.scripts]
+career = "career.main:main"
