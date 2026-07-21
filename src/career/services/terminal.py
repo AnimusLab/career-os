@@ -11,6 +11,7 @@ Rules
 
 from __future__ import annotations
 
+from typing import Any
 from rich.console import Console
 from rich.panel import Panel
 from rich.rule import Rule
@@ -31,7 +32,7 @@ class TerminalService:
 
     # ------------------------------------------------------------------
 
-    def print(self, *args, **kwargs) -> None:
+    def print(self, *args: Any, **kwargs: Any) -> None:
         """
         Print to the terminal.
         """

@@ -9,9 +9,8 @@ from pathlib import Path
 import pytest
 from typer.testing import CliRunner
 
-from career.main import app
-from career.services.filesystem import FilesystemService
 
+from career.services.filesystem import FilesystemService
 
 @pytest.fixture()
 def runner() -> CliRunner:

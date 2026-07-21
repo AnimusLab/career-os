@@ -29,7 +29,7 @@ class Command:
 
     description: str
 
-    handler: Callable
+    handler: Callable[..., object]
 
     aliases: tuple[str, ...] = field(default_factory=tuple)
 

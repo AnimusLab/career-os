@@ -9,4 +9,18 @@ black>=25.1.0
 
 mypy>=1.17.0
 
+-r requirements.txt
+
+pytest>=8.4.0
+pytest-cov>=6.2.0
+
+ruff>=0.12.0
+
+black>=25.1.0
+
+mypy>=1.17.0
+types-PyYAML
+
+pre-commit>=4.2.0
+
 pre-commit>=4.2.0

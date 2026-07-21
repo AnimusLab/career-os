@@ -75,3 +75,38 @@ def test_tokenize_handles_unmatched_quote_as_plain_token() -> None:
     tokens = Tokenizer.tokenize('apply to "factwise')
 
     assert [token.text for token in tokens] == ["apply", "to", '"factwise']
+
+
+# ------------------------------------------------------------------ #
+# from_words — for argv, where the shell already split/unquoted things
+# ------------------------------------------------------------------ #
+
+def test_from_words_treats_each_item_as_one_token() -> None:
+    # This is what argv looks like AFTER the shell has already consumed
+    # the quotes around "React Hooks" — it arrives as one item.
+    argv_style = ["note", "create", "React Hooks", "react", "frontend"]
+
+    tokens = Tokenizer.from_words(argv_style)
+
+    assert [token.text for token in tokens] == argv_style
+    assert tokens[2].normalized == "react hooks"
+
+
+def test_from_words_does_not_resplit_multiword_items() -> None:
+    # The exact bug this method exists to avoid: rejoining argv with
+    # spaces and running it back through tokenize() would re-split
+    # "React Hooks" into two tokens. from_words must not do that.
+    tokens = Tokenizer.from_words(["React Hooks"])
+
+    assert len(tokens) == 1
+    assert tokens[0].text == "React Hooks"
+
+
+def test_from_words_empty_list() -> None:
+    assert Tokenizer.from_words([]) == []
+
+
+def test_from_words_normalizes_and_strips_punctuation() -> None:
+    tokens = Tokenizer.from_words(["Factwise,", "TODAY!"])
+
+    assert [token.normalized for token in tokens] == ["factwise", "today"]
